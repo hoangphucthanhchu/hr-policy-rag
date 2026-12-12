@@ -1,0 +1,14 @@
+# Laptop-friendly HR Policy RAG (OpenAI API). No GPU / torch / vLLM.
+openai>=1.60
+fastapi>=0.115
+uvicorn[standard]>=0.32
+streamlit>=1.40
+httpx>=0.27
+python-dotenv>=1.0
+pydantic>=2.9
+lancedb>=0.15
+bm25s>=0.2
+PyStemmer>=2.2
+numpy>=1.26
+pandas>=2.2
+pytest>=8.3
