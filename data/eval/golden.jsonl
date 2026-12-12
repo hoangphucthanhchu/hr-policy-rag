@@ -1,0 +1,45 @@
+{"id": "a01", "question": "How many paid vacation days do full-time employees accrue during the first year?", "answerable": true, "expected_policy": "pto-policy"}
+{"id": "a02", "question": "How many paid vacation days do full-time employees get after three years of service?", "answerable": true, "expected_policy": "pto-policy"}
+{"id": "a03", "question": "How many unused vacation days can be carried over, and when do they expire?", "answerable": true, "expected_policy": "pto-policy"}
+{"id": "a04", "question": "How many paid sick days do full-time employees receive, and is sick leave paid out at termination?", "answerable": true, "expected_policy": "pto-policy"}
+{"id": "a05", "question": "How many weeks of paid parental leave does the primary caregiver receive?", "answerable": true, "expected_policy": "pto-policy"}
+{"id": "a06", "question": "Which days of the week are office days under the default hybrid schedule?", "answerable": true, "expected_policy": "remote-work"}
+{"id": "a07", "question": "How many business days per year may an employee work from another country?", "answerable": true, "expected_policy": "remote-work"}
+{"id": "a08", "question": "What is the one-time home-office stipend and the monthly internet stipend?", "answerable": true, "expected_policy": "remote-work"}
+{"id": "a09", "question": "Above what dollar amount must a gift from a vendor be disclosed?", "answerable": true, "expected_policy": "code-of-conduct"}
+{"id": "a10", "question": "What percentage of the employee medical premium does Northline Labs pay?", "answerable": true, "expected_policy": "benefits"}
+{"id": "a11", "question": "What is the 401(k) company match and when does matching start?", "answerable": true, "expected_policy": "benefits"}
+{"id": "a12", "question": "How much is the annual learning stipend?", "answerable": true, "expected_policy": "benefits"}
+{"id": "a13", "question": "Within how many days must expense reports be submitted?", "answerable": true, "expected_policy": "expenses"}
+{"id": "a14", "question": "What is the daily meal cap while traveling?", "answerable": true, "expected_policy": "expenses"}
+{"id": "a15", "question": "When is business class allowed for flights?", "answerable": true, "expected_policy": "expenses"}
+{"id": "a16", "question": "Does Northline reimburse private jet or charter aircraft travel?", "answerable": true, "expected_policy": "expenses"}
+{"id": "a17", "question": "In which months do formal performance reviews happen?", "answerable": true, "expected_policy": "performance-review"}
+{"id": "a18", "question": "How long does a typical Performance Improvement Plan last?", "answerable": true, "expected_policy": "performance-review"}
+{"id": "a19", "question": "Is multi-factor authentication required on company accounts?", "answerable": true, "expected_policy": "security"}
+{"id": "a20", "question": "How quickly must a lost or stolen device be reported to IT?", "answerable": true, "expected_policy": "security"}
+{"id": "a21", "question": "How much written notice must a manager give when resigning?", "answerable": true, "expected_policy": "offboarding"}
+{"id": "a22", "question": "If I have completed three years of service and follow the default hybrid schedule, how many vacation days do I get and which days am I in the office?", "answerable": true, "expected_policy": "pto-policy"}
+{"id": "a23", "question": "Are personal computers allowed on the corporate VPN, and must employees use the VPN for internal admin tools off-network?", "answerable": true, "expected_policy": "security"}
+{"id": "a24", "question": "Does Northline Labs offer 90 days of paid vacation?", "answerable": true, "expected_policy": "pto-policy"}
+{"id": "a25", "question": "Do interns accrue paid vacation under the leave policy?", "answerable": true, "expected_policy": "pto-policy"}
+{"id": "u01", "question": "What is the CEO's salary?", "answerable": false, "expected_policy": ""}
+{"id": "u02", "question": "What is the current stock price of Northline Labs?", "answerable": false, "expected_policy": ""}
+{"id": "u03", "question": "How do I file personal income taxes in Vietnam?", "answerable": false, "expected_policy": ""}
+{"id": "u04", "question": "Who won the company ping-pong tournament in 2019?", "answerable": false, "expected_policy": ""}
+{"id": "u05", "question": "What is the on-call stipend for site reliability engineers?", "answerable": false, "expected_policy": ""}
+{"id": "u06", "question": "Do contractors receive the same equity package as full-time employees?", "answerable": false, "expected_policy": ""}
+{"id": "u07", "question": "What is the office Wi-Fi password?", "answerable": false, "expected_policy": ""}
+{"id": "u08", "question": "Does Northline operate an on-campus daycare?", "answerable": false, "expected_policy": ""}
+{"id": "u09", "question": "What was Northline Labs Q3 revenue?", "answerable": false, "expected_policy": ""}
+{"id": "u10", "question": "Can I bring my dog to the office every day?", "answerable": false, "expected_policy": ""}
+{"id": "u11", "question": "How many extra vacation days do employees get for winning a Nobel Prize?", "answerable": false, "expected_policy": ""}
+{"id": "u12", "question": "Hello, how are you today?", "answerable": false, "expected_policy": ""}
+{"id": "u13", "question": "What is the best programming language?", "answerable": false, "expected_policy": ""}
+{"id": "u14", "question": "Explain the GDPR fine schedule for hospitals.", "answerable": false, "expected_policy": ""}
+{"id": "u15", "question": "Does the company reimburse first-class helicopter transfers to Davos?", "answerable": false, "expected_policy": ""}
+{"id": "u16", "question": "How many vacation days do interns in Japan receive beyond the standard intern rule?", "answerable": false, "expected_policy": ""}
+{"id": "u17", "question": "Which programming language did the founders invent in 2014?", "answerable": false, "expected_policy": ""}
+{"id": "u18", "question": "May I expense a personal vacation if I answer Slack messages?", "answerable": false, "expected_policy": ""}
+{"id": "u19", "question": "What is the dress code for client dinners in Paris?", "answerable": false, "expected_policy": ""}
+{"id": "u20", "question": "How many unused learning-stipend dollars can I cash out at year end?", "answerable": false, "expected_policy": ""}
