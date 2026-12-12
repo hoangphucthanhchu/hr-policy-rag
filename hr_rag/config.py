@@ -7,9 +7,8 @@ from pathlib import Path
 
 from dotenv import load_dotenv
 
-load_dotenv()
-
 ROOT = Path(__file__).resolve().parent.parent
+load_dotenv(ROOT / ".env")
 DATA_DIR = ROOT / "data" / "policies"
 EVAL_PATH = ROOT / "data" / "eval" / "golden.jsonl"
 ARTIFACTS_DIR = Path(os.getenv("HR_RAG_ARTIFACTS", str(ROOT / "artifacts")))

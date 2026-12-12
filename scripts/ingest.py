@@ -19,9 +19,12 @@ def main() -> None:
     chunks = load_policy_chunks(DATA_DIR)
     if not chunks:
         raise SystemExit(f"No policy markdown files found in {DATA_DIR}")
-    llm = OpenAILLM()
-    vectors = llm.embed([c.text for c in chunks])
-    HybridIndex.build(chunks, vectors, ARTIFACTS_DIR)
+    try:
+        llm = OpenAILLM()
+        vectors = llm.embed([c.text for c in chunks])
+        HybridIndex.build(chunks, vectors, ARTIFACTS_DIR)
+    except Exception as exc:
+        raise SystemExit(f"[ingest] failed: {exc}") from exc
     print(f"[ingest] policies={len(list(DATA_DIR.glob('*.md')))} chunks={len(chunks)}")
     print(f"[ingest] wrote index to {ARTIFACTS_DIR}")
 

@@ -26,10 +26,11 @@ class OpenAILLM:
         embed_model: str | None = None,
         base_url: str | None = None,
     ) -> None:
-        key = api_key if api_key is not None else config.OPENAI_API_KEY
-        if not key:
+        key = (api_key if api_key is not None else config.OPENAI_API_KEY).strip()
+        if not key or key in {"sk-...", "sk-"} or key.endswith("..."):
             raise RuntimeError(
-                "OPENAI_API_KEY is missing. Copy .env.example to .env and add your key."
+                "OPENAI_API_KEY is missing or still the placeholder from .env.example. "
+                "Edit .env and paste a real key from https://platform.openai.com/account/api-keys"
             )
         self.client = OpenAI(api_key=key, base_url=base_url or config.OPENAI_BASE_URL)
         self.gen_model = gen_model or config.GEN_MODEL
