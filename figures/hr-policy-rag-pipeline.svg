@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="900" viewBox="0 0 1120 900" role="img" aria-labelledby="title desc">
+  <title id="title">HR Policy RAG pipeline</title>
+  <desc id="desc">Offline ingest builds a hybrid handbook index. Online questions are routed, retrieved, graded, generated with citations, verified claim by claim, then answered or abstained.</desc>
+  <rect width="1120" height="900" fill="#f6f4ef"/>
+  <text x="48" y="50" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#1c1917">HR Policy RAG</text>
+  <text x="48" y="76" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" fill="#57534e">Grounded handbook answers, or a calibrated abstention</text>
+
+  <rect x="48" y="100" width="1024" height="128" rx="16" fill="#ffffff" stroke="#d6d3cd"/>
+  <text x="68" y="126" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" letter-spacing="1.4" fill="#78716c">OFFLINE INGEST</text>
+
+  <rect x="68" y="142" width="196" height="64" rx="10" fill="#f6f4ef" stroke="#1c1917"/>
+  <text x="166" y="170" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" fill="#1c1917">Handbook Markdown</text>
+  <text x="166" y="190" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" fill="#57534e">8 Northline policies</text>
+  <path d="M276 174 H312" stroke="#1c1917" stroke-width="1.5" fill="none"/>
+  <polygon points="312,174 304,169 304,179" fill="#1c1917"/>
+
+  <rect x="320" y="142" width="196" height="64" rx="10" fill="#f6f4ef" stroke="#1c1917"/>
+  <text x="418" y="170" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" fill="#1c1917">Heading chunks</text>
+  <text x="418" y="190" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" fill="#57534e">policy + section ids</text>
+  <path d="M528 174 H564" stroke="#1c1917" stroke-width="1.5" fill="none"/>
+  <polygon points="564,174 556,169 556,179" fill="#1c1917"/>
+
+  <rect x="572" y="142" width="220" height="64" rx="10" fill="#eef4ff" stroke="#1d4ed8"/>
+  <text x="682" y="170" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" fill="#1c1917">Hybrid index</text>
+  <text x="682" y="190" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" fill="#1e40af">LanceDB + BM25</text>
+  <path d="M804 174 H840" stroke="#1c1917" stroke-width="1.5" fill="none"/>
+  <polygon points="840,174 832,169 832,179" fill="#1c1917"/>
+
+  <rect x="848" y="142" width="196" height="64" rx="10" fill="#f6f4ef" stroke="#1c1917"/>
+  <text x="946" y="170" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" fill="#1c1917">artifacts/</text>
+  <text x="946" y="190" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" fill="#57534e">ready for queries</text>
+
+  <rect x="48" y="248" width="1024" height="608" rx="16" fill="#ffffff" stroke="#d6d3cd"/>
+  <text x="68" y="274" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" letter-spacing="1.4" fill="#78716c">ONLINE QUESTION</text>
+
+  <rect x="68" y="292" width="176" height="56" rx="10" fill="#1c1917"/>
+  <text x="156" y="326" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" fill="#fafaf9">Employee question</text>
+  <path d="M244 320 H276" stroke="#1c1917" stroke-width="1.5" fill="none"/>
+  <polygon points="276,320 268,315 268,325" fill="#1c1917"/>
+
+  <rect x="284" y="292" width="168" height="56" rx="10" fill="#f6f4ef" stroke="#1c1917"/>
+  <text x="368" y="316" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" fill="#1c1917">Router</text>
+  <text x="368" y="334" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" fill="#57534e">lookup or skip search</text>
+
+  <path d="M368 348 V380" stroke="#9f1239" stroke-width="1.5" fill="none"/>
+  <polygon points="368,388 363,380 373,380" fill="#9f1239"/>
+  <text x="380" y="372" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" fill="#9f1239">no retrieval</text>
+  <rect x="284" y="396" width="168" height="48" rx="10" fill="#fff1f2" stroke="#9f1239"/>
+  <text x="368" y="425" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" fill="#9f1239">Abstain</text>
+
+  <path d="M452 320 H484" stroke="#1c1917" stroke-width="1.5" fill="none"/>
+  <polygon points="484,320 476,315 476,325" fill="#1c1917"/>
+
+  <rect x="492" y="284" width="552" height="196" rx="12" fill="#eef4ff" stroke="#1d4ed8"/>
+  <text x="510" y="308" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" letter-spacing="1.2" fill="#1d4ed8">1  RETRIEVE</text>
+
+  <rect x="510" y="324" width="124" height="52" rx="8" fill="#ffffff" stroke="#1d4ed8"/>
+  <text x="572" y="346" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#1c1917">Dense + BM25</text>
+  <text x="572" y="364" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" fill="#1e40af">search both</text>
+  <path d="M634 350 H654" stroke="#1d4ed8" stroke-width="1.5" fill="none"/>
+  <polygon points="654,350 646,345 646,355" fill="#1d4ed8"/>
+
+  <rect x="662" y="324" width="108" height="52" rx="8" fill="#ffffff" stroke="#1d4ed8"/>
+  <text x="716" y="346" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#1c1917">RRF fuse</text>
+  <text x="716" y="364" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" fill="#1e40af">top 12</text>
+  <path d="M770 350 H790" stroke="#1d4ed8" stroke-width="1.5" fill="none"/>
+  <polygon points="790,350 782,345 782,355" fill="#1d4ed8"/>
+
+  <rect x="798" y="324" width="112" height="52" rx="8" fill="#ffffff" stroke="#1d4ed8"/>
+  <text x="854" y="346" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#1c1917">LLM rerank</text>
+  <text x="854" y="364" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" fill="#1e40af">keep 6</text>
+  <path d="M910 350 H930" stroke="#1d4ed8" stroke-width="1.5" fill="none"/>
+  <polygon points="930,350 922,345 922,355" fill="#1d4ed8"/>
+
+  <rect x="938" y="324" width="86" height="52" rx="8" fill="#ffffff" stroke="#1d4ed8"/>
+  <text x="981" y="346" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#1c1917">Grade</text>
+  <text x="981" y="364" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" fill="#1e40af">0 to 1</text>
+
+  <rect x="510" y="392" width="156" height="36" rx="8" fill="#ffffff" stroke="#1d4ed8"/>
+  <text x="588" y="415" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" fill="#1e3a8a">grade &gt;= 0.70</text>
+  <rect x="678" y="392" width="176" height="36" rx="8" fill="#ffffff" stroke="#1d4ed8"/>
+  <text x="766" y="415" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" fill="#1e3a8a">0.40-0.70 rewrite once</text>
+  <rect x="866" y="392" width="158" height="36" rx="8" fill="#fff1f2" stroke="#9f1239"/>
+  <text x="945" y="415" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" fill="#9f1239">grade &lt; 0.40 abstain</text>
+
+  <path d="M766 428 V448 H572 V428" stroke="#1d4ed8" stroke-width="1.2" fill="none" stroke-dasharray="4 4"/>
+  <text x="590" y="462" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" fill="#1d4ed8">rewrite returns to retrieve</text>
+
+  <path d="M768 480 V500" stroke="#1d4ed8" stroke-width="1.5" fill="none"/>
+  <polygon points="768,508 763,500 773,500" fill="#1d4ed8"/>
+
+  <rect x="492" y="516" width="260" height="112" rx="12" fill="#ecfdf8" stroke="#0f766e"/>
+  <text x="510" y="540" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" letter-spacing="1.2" fill="#0f766e">2  GENERATE</text>
+  <rect x="510" y="552" width="224" height="58" rx="8" fill="#ffffff" stroke="#0f766e"/>
+  <text x="622" y="576" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" fill="#1c1917">Cited draft</text>
+  <text x="622" y="596" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" fill="#115e59">cite every sentence or abstain</text>
+
+  <path d="M752 572 H784" stroke="#1c1917" stroke-width="1.5" fill="none"/>
+  <polygon points="784,572 776,567 776,577" fill="#1c1917"/>
+
+  <rect x="792" y="516" width="252" height="112" rx="12" fill="#fff7ed" stroke="#c2410c"/>
+  <text x="810" y="540" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" letter-spacing="1.2" fill="#c2410c">3  VERIFY</text>
+  <rect x="810" y="552" width="216" height="58" rx="8" fill="#ffffff" stroke="#c2410c"/>
+  <text x="918" y="576" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" fill="#1c1917">Claim gate</text>
+  <text x="918" y="596" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" fill="#9a3412">weakest claim &gt;= 0.50</text>
+
+  <path d="M918 628 V648" stroke="#1c1917" stroke-width="1.5" fill="none"/>
+  <polygon points="918,656 913,648 923,648" fill="#1c1917"/>
+
+  <rect x="492" y="664" width="552" height="164" rx="12" fill="#f6f4ef" stroke="#1c1917"/>
+  <text x="510" y="688" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" letter-spacing="1.2" fill="#44403c">4  DECIDE</text>
+
+  <rect x="510" y="708" width="248" height="72" rx="10" fill="#ecfdf3" stroke="#166534"/>
+  <text x="634" y="738" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16" fill="#166534">Answered</text>
+  <text x="634" y="760" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" fill="#14532d">citations + verified claims</text>
+
+  <rect x="778" y="708" width="244" height="72" rx="10" fill="#fff1f2" stroke="#9f1239"/>
+  <text x="900" y="738" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16" fill="#9f1239">Abstain</text>
+  <text x="900" y="760" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" fill="#9f1239">any gate fails</text>
+
+  <text x="68" y="876" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" fill="#57534e">Chat UI and eval call the same agent. Eval scores answered versus abstained.</text>
+</svg>

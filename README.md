@@ -17,16 +17,9 @@ An HR bot that invents PTO, notice periods, or benefits is a compliance risk. Th
 
 ## Architecture
 
-```text
-question
-  -> route (no_retrieval | single_hop | multi_hop)
-  -> hybrid retrieve (dense LanceDB + BM25) + reciprocal rank fusion
-  -> LLM rerank
-  -> grade evidence; rewrite once if borderline
-  -> cited generation
-  -> claim verification
-  -> answered with citations, or abstain
-```
+![HR Policy RAG pipeline: ingest, retrieve, cite, verify, answer or abstain](figures/hr-policy-rag-pipeline.png)
+
+Ingest is offline. Chat and eval call the same agent. A question is answered only after retrieval, cited generation, and claim verification all pass.
 
 | Layer | Implementation |
 | --- | --- |
